@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "solrhubarb:lunchbox"
+    }
+  ],
+  "type": "solrhubarb:shaped_upgrade_food_container",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "GBG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "B": {
+      "item": "solrhubarb:lunchbag"
+    }
+  },
+  "result": {
+    "id": "solrhubarb:lunchbox"
+  }
+}

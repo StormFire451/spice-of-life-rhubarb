@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="solrhubarb"
+version="${version}"
+displayName="Spice of Life Rhubarb"
+# Players can join without it while serverOnly=true in common.json.
+displayTest="IGNORE_ALL_VERSION"
+description='''Food diversity in the style of Spice of Life: eat a varied diet to earn extra hearts and other rewards.
+
+Each food's complexity is worked out automatically from its recipe tree (how many steps, which stations and tools, how many ingredients), plus its nutrition and saturation, on a straight line from an apple (0.6) to the most complex food in the pack (50). Expensive ingredients like gold add bonuses. Works with any modpack.
+
+Server: config/solrhubarb/common.json. With serverOnly=true (default) players can join without the mod and use /rhubarb diversity, /rhubarb eaten and /rhubarb explain.
+Client (optional): food tooltips showing complexity, how much eating it now changes your diversity and when you last ate it; set a key for the food book under Controls.'''
+
+[[mixins]]
+config="solrhubarb.mixins.json"
+
+[[dependencies.solrhubarb]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.solrhubarb]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+# Same job: would double up hearts and tooltips. Its lunchboxes, food book and food history carry over.
+[[dependencies.solrhubarb]]
+modId="solonion"
+type="incompatible"
+reason="Spice of Life Rhubarb replaces Spice of Life Onion. Remove Onion; lunchboxes, food books and eaten-food history carry over."
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
